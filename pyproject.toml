@@ -1,0 +1,16 @@
+
+[project]
+name = "custom_branding"
+authors = [
+    { name = "Nasif", email = "nasif@example.com"}
+]
+description = "White labeling"
+requires-python = ">=3.10"
+dynamic = ["version"]
+
+[tool.flit.module]
+name = "custom_branding"
+
+[build-system]
+requires = ["flit_core >=3.2,<4"]
+build-backend = "flit_core.buildapi"

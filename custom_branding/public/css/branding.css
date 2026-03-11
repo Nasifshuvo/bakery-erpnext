@@ -1,0 +1,16 @@
+
+/* Hide Help, About, and Documentation from the Desk */
+[data-label="Help"], 
+[data-label="About"], 
+[data-label="Documentation"], 
+[data-label="Support"],
+.dropdown-help,
+#navbar-help,
+.footer-powered-by {
+    display: none !important;
+}
+
+/* Optional: Clean up any remaining small references */
+.built-with-frappe {
+    display: none !important;
+}
